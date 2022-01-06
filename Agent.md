@@ -13,7 +13,7 @@ Return or Set the ID of the agent
 Return or Set the speed of the agent 
 
 ### Get/Set_Value
-Return or Set the value of the agent, -1 if the agent arrived to his destintion. 
+Return or Set the value of the agent- the total value of the pokemons the agent eat until now
 
 ### addToPath():
 Set the path the agent needs to move on to get the pokemon as fast as he can
