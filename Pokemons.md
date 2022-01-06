@@ -11,3 +11,6 @@ Return or Set get the direction of the edge (-1 or 1)
 ### Get/Set_Pos
 Return or Set the position of pokemon
 
+### GetNode_Src/Dst():
+get id of node
+
