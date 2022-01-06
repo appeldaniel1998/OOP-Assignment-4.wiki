@@ -27,11 +27,8 @@ Returns the list of pokemons for each agent
 ###  getPokLstHead():
 Returns the list of pokemons for each agent
 
-### addToPath():
-
-
-
-
+### quadratic():
+Method to calculate the results of a quadratic equation (2 values)
 
 ## Complex Algorithms
 
@@ -39,4 +36,5 @@ Returns the list of pokemons for each agent
 
 ### distanceFromSrcNode():
 
-### find_Crr_pos_of_agent():
+### findCurrPosOfAgent():
+This function gets agent and returns his current position (Point)
