@@ -8,7 +8,7 @@ Each Pokémon has a value, a position, type - to specify if the the Pokémon is 
 Checks the edge of the Pokémon. Assigns it to the Pokémon attributes
 
 ### Get/Set_Value
-Return or Set the value of the agent, -1 if the agent arrived to its destination. 
+Return or Set the value of the pokemon. -1 or 1, according to the direction of the pokemon 
 
 ### Get/Set_Type
 Return or Set get the direction of the edge the Pokémon on it (-1 or 1) 
