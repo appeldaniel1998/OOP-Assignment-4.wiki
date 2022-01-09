@@ -1,5 +1,6 @@
 # OOP Course: Assignment 4: Pokemon game
-Welcome to the OOP-Assignment-4 wiki! 
+Welcome to the OOP-Assignment-4 wiki!  
+![](https://media.giphy.com/media/mqWZoUiub0cyA/giphy.gif)
 
 ## Preface
 
