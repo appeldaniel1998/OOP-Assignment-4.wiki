@@ -35,9 +35,3 @@ Returns the list of pokemons for each agent
 ### quadratic():
 Method to calculate the results of a quadratic equation (2 values)
 
-## Complex Algorithms
-
-### distanceFromSrcNode():
-
-### findCurrPosOfAgent():
-This function gets agent and returns his current position (Point)
