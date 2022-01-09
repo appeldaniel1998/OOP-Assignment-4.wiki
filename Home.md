@@ -8,6 +8,8 @@ This project represent a “Pokemon game” in which given a weighted graph, a s
 
 The class diagram UML is presented below, or its code may be seen in the tests folder:  
 
+![alt text] 
+
 ## Tests and Performance
 To test the correctness of the program and its functions, multiple test classes were created, unit testing was implemented and run. These were all saved to the Tests folder and can be viewed and reviewed there.
 
