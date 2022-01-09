@@ -1,7 +1,7 @@
-This class represnts the pokemons placed on the graph during the game.   
-Each pokemon has value, pos, type, src and destintion. 
+ This class represnts the pokemons placed on the graph during the game.  
+ Each pokemon has value, pos, type, src and destintion. 
 
-![](file:///C:/Users/Tal/Desktop/CS/%D7%A9%D7%A0%D7%94%20%D7%91/%D7%A1%D7%99%D7%A1%D7%9E%D7%98%D7%A8%20%D7%90/%D7%9E%D7%95%D7%A0%D7%97%D7%99%20%D7%A2%D7%A6%D7%9E%D7%99%D7%9D/%D7%9E%D7%98%D7%9C%D7%95%D7%AA/%D7%9E%D7%98%D7%9C%D7%94%205/pokemon_gif.mp4) 
+![](https://media.giphy.com/media/10LKovKon8DENq/giphy.gif)
 
 
 ### findSrcDest()
