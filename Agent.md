@@ -1,5 +1,5 @@
-This class represnts an Agent in the game that needs to catch the pokemons.  
-Each agent has ID, value and speed, current position, src and destintion. 
+This class represnts an Agent in the game whose purpose is to catch the pokemons and thus maximize its score.  
+Each agent has an ID, a value (current score) , speed, current position, source and destination. 
 
 ![](https://media.giphy.com/media/vsyKKf1t22nmw/giphy.gif)
 
@@ -36,8 +36,6 @@ Returns the list of pokemons for each agent
 Method to calculate the results of a quadratic equation (2 values)
 
 ## Complex Algorithms
-
-### addTimeStamps(): 
 
 ### distanceFromSrcNode():
 
